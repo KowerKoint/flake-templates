@@ -13,6 +13,11 @@
         path = ./ctf;
         description = "CTF";
       };
+
+      lean = {
+        path = ./lean;
+        description = "Lean";
+      };
     };
   };
 }
