@@ -12,6 +12,7 @@
       {
         devShells.default = pkgs.mkShell {
           packages = [
+            pkgs.git
             pkgs.elan
             pkgs.lean-lsp-mcp   # Lean LSP MCP server (provides the `lean-lsp-mcp` binary)
             pkgs.ripgrep        # local search backend for lean-lsp-mcp

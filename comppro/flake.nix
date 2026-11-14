@@ -15,6 +15,7 @@
             pyright
           ];
           packages = with pkgs; [
+            git
             gcc
             gdb
             clang-tools
