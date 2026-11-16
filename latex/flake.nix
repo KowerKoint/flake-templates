@@ -25,7 +25,7 @@
             packages = with pkgs; [
               git
               texliveFull
-              poppler_utils
+              poppler-utils
               curl
               ripgrep
             ];
