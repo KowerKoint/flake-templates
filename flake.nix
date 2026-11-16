@@ -18,6 +18,11 @@
         path = ./lean;
         description = "Lean";
       };
+
+      latex = {
+        path = ./latex;
+        description = "LaTeX";
+      };
     };
   };
 }
