@@ -23,6 +23,11 @@
         path = ./latex;
         description = "LaTeX";
       };
+
+      latex = {
+        path = ./qulacs;
+        description = "Qulacs";
+      };
     };
   };
 }
